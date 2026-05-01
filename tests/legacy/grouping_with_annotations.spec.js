@@ -1,0 +1,35 @@
+import { test,expect } from "@playwright/test"
+
+test.describe("Group 1",() =>{
+
+test("test1",() =>{
+console.log("this is testcase 1 ")
+})
+
+test("test2",() =>{
+console.log("this is testcase 2 ")
+})
+
+test("test3",() =>{
+console.log("this is testcase 3 ")
+})
+ 
+test("test4",() =>{
+console.log("this is testcase 4 ")
+})
+
+})
+
+
+test.describe("Group 2",() =>{
+
+test.slow("test5",() =>{
+
+console.log("this is testcase 5 ")
+})
+
+test("test6",() =>{
+console.log("this is testcase 6 ")
+})
+
+})
