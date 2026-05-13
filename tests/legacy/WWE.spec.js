@@ -25,17 +25,31 @@ test('Working with checkboxs', async ({ page }) => {
 
     await page.goto('https://rahulshettyacademy.com/AutomationPractice/');
 
-    const checkboxs = await page.$$('//input[@type="checkbox"]')
-    await page.waitForTimeout(2000);
-    for (let checkbox of checkboxs) {
+    // const checkboxs = await page.$$('//input[@type="checkbox"]')
+    // await page.waitForTimeout(2000);
+    // for (let checkbox of checkboxs) {
 
-        await checkbox.check()
-    }
-    await page.waitForTimeout(2000);
-    for (let checkbox of checkboxs) {
+    //     await checkbox.check()
+    //     await expect(checkbox).toBeChecked()
+    // } 
 
-        await checkbox.uncheck()
+      const checkboxes = page.locator('//input[@type="checkbox"]');
+
+    for (let i = 0; i < await checkboxes.count(); i++) {
+        await checkboxes.nth(i).check();
+        await expect(checkboxes.nth(i)).toBeChecked();
     }
+    // await page.waitForTimeout(2000);
+    // for (let checkbox of checkboxes) {
+
+    //     await checkbox.uncheck()
+    // }
+     for (let i = 0; i < await checkboxes.count(); i++) {
+        await checkboxes.nth(i).uncheck();
+        await expect(checkboxes.nth(i)).not.toBeChecked();
+    }
+
+
 })
 
 //radio button
