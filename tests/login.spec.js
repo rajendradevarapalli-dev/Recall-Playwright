@@ -1,4 +1,4 @@
-import{test,expect}from '@playwright/test'
+    import{test,expect}from '@playwright/test'
 import { loginPage } from '../pages/loginpage.po'
 import data from '../testdata/logindata.json'
 

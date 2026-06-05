@@ -7,7 +7,7 @@ export class addEmployeePage {
         this.page = page
         this.pimMenu = page.locator('(//li[@class="oxd-main-menu-item-wrapper"])[2]');
         this.addEmployeeLink = page.locator('//li[contains(.,"List")]')
-        this.addEmpBtn = page.locator('//button[@class="oxd-button oxd-button--medium oxd-button--secondary"]')
+        this.addEmpBtn  = page.locator('//button[@class="oxd-button oxd-button--medium oxd-button--secondary"]')
         this.firstNameInput = page.locator('//input[@name="firstName"]')
         this.lastNameInput = page.locator('//input[@name="lastName"]')
         this.saveBtn = page.locator('//button[@type="submit"]');
